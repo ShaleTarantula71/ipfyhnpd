@@ -1,5 +1,5 @@
 {
-  "server_time": "2026-11-30 16:06:22",
+  "server_time": "2026-12-01 09:30:16",
   "active_source": "gate15",
   "sources": {
     "gate15": "15m四因子精调闸",
@@ -24,7 +24,7 @@
     "available": true,
     "signal": 0,
     "fire": "",
-    "updated": "2026-11-30 16:06:21",
+    "updated": "2026-12-01 08:51:12",
     "last_date": "2026-11-30",
     "last_bar_ts": "2026-11-30 15:00:00",
     "latest_close": 152394.296875,
@@ -52,7 +52,7 @@
       "from": "pool1",
       "to": "pool5"
     },
-    "note": "swap_state.json 陈旧 56 天（asof=2026-10-05），已抑制输出",
+    "note": "swap_state.json 陈旧 57 天（asof=2026-10-05），已抑制输出",
     "ref": {
       "date": "2026-09-30",
       "close": 155404.5,
