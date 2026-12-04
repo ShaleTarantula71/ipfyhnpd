@@ -1,5 +1,5 @@
 {
-  "server_time": "2026-12-03 15:10:09",
+  "server_time": "2026-12-04 09:30:17",
   "active_source": "gate15",
   "sources": {
     "gate15": "15m四因子精调闸",
@@ -24,7 +24,7 @@
     "available": true,
     "signal": 0,
     "fire": "",
-    "updated": "2026-12-03 15:10:09",
+    "updated": "2026-12-04 08:51:12",
     "last_date": "2026-12-03",
     "last_bar_ts": "2026-12-03 15:00:00",
     "latest_close": 151773.296875,
@@ -34,9 +34,9 @@
     "meaning": "满仓"
   },
   "swap": {
-    "available": false,
+    "available": true,
     "tag": "sw15",
-    "asof": "2026-10-05",
+    "asof": "2026-12-03",
     "reg": 0,
     "current": {
       "pool": "pool5",
@@ -52,13 +52,13 @@
       "from": "pool1",
       "to": "pool5"
     },
-    "note": "swap_state.json 陈旧 59 天（asof=2026-10-05），已抑制输出",
+    "note": "397999 15m 末棒 vs MA320; 前日判定, 次日生效(当日整日同池)",
     "ref": {
-      "date": "2026-09-30",
-      "close": 155404.5,
-      "ma320": 191635.87102050782
+      "date": "2026-12-03",
+      "close": 151773.296875,
+      "ma320": 193647.8647949219
     },
-    "updated": "2026-10-05 20:00:42"
+    "updated": "2026-12-03 21:33:05"
   },
   "combo": {
     "available": true,
