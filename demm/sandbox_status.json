@@ -1,11 +1,11 @@
 {
   "source": "sandbox_email",
   "subject": "ETF轮动策略 | [动量排序] pool5 @ 11:00 冠军 000905.SS",
-  "received_at": "2026-12-08 11:00:03",
+  "received_at": "2026-12-08 11:05:40",
   "channel": "imap+send_email",
   "ts": "2026-12-08 11:00:00",
   "pool": "pool5",
-  "position_raw": "588080.SS (38300 股)",
+  "position_raw": "588080.SS (99800 股)",
   "position": "满仓",
   "rankings": [
     {
