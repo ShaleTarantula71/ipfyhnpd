@@ -1,5 +1,5 @@
 {
-  "server_time": "2026-12-11 13:32:58",
+  "server_time": "2026-12-11 13:33:24",
   "active_source": "gate15",
   "sources": {
     "gate15": "15m四因子精调闸",
@@ -24,13 +24,13 @@
     "available": true,
     "signal": 0,
     "fire": "",
-    "updated": "2026-12-11 08:50:46",
-    "last_date": "2026-12-10",
-    "last_bar_ts": "2026-12-10 15:00:00",
-    "latest_close": 146188.796875,
+    "updated": "2026-12-11 13:33:06",
+    "last_date": "2026-12-11",
+    "last_bar_ts": "2026-12-11 13:31:00",
+    "latest_close": 144413.796875,
     "cash_ratio": 11.16,
     "expiry": [],
-    "note": "收盘后全量重算（bar_daily 权威收盘日线，覆盖盘中实时行；库=子库）",
+    "note": "盘中实时版(当日未收盘日线)；与收盘后 recompute_all 同口径九函数",
     "meaning": "满仓"
   },
   "swap": {
@@ -66,11 +66,11 @@
     "meaning": "满仓",
     "hold_m9": 1,
     "hold_gate15": 1,
-    "provisional": true,
-    "final": false,
+    "provisional": false,
+    "final": true,
     "slot": "13:30",
     "gate15_ts": "2026-12-11 13:30:00",
-    "m9_updated": "2026-12-11 08:50:46",
-    "note": "组合信号：空仓 = m9 或 gate15 任一空仓；仅两者都满仓才满仓（★半成品：m9 未定稿）"
+    "m9_updated": "2026-12-11 13:33:06",
+    "note": "组合信号：空仓 = m9 或 gate15 任一空仓；仅两者都满仓才满仓"
   }
 }
