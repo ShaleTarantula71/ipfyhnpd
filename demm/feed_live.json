@@ -1,5 +1,5 @@
 {
-  "server_time": "2026-12-18 14:46:05",
+  "server_time": "2026-12-18 15:17:29",
   "active_source": "gate15",
   "sources": {
     "gate15": "15m四因子精调闸",
@@ -13,7 +13,7 @@
     "available": true,
     "signal": 1,
     "fire": "STF",
-    "latest_ts": "2026-12-18 14:45:00",
+    "latest_ts": "2026-12-18 15:00:00",
     "expiry": {},
     "cash_ratio": 6.24,
     "meaning": "空仓",
@@ -24,19 +24,19 @@
     "available": true,
     "signal": 0,
     "fire": "",
-    "updated": "2026-12-18 13:46:19",
+    "updated": "2026-12-18 15:17:28",
     "last_date": "2026-12-18",
-    "last_bar_ts": "2026-12-18 13:44:00",
-    "latest_close": 137951.109375,
+    "last_bar_ts": "2026-12-18 15:00:00",
+    "latest_close": 136731.796875,
     "cash_ratio": 11.15,
     "expiry": [],
-    "note": "盘中实时版(当日未收盘日线)；与收盘后 recompute_all 同口径九函数",
+    "note": "收盘后全量重算（bar_daily 权威收盘日线，覆盖盘中实时行；库=子库）",
     "meaning": "满仓"
   },
   "swap": {
     "available": true,
     "tag": "sw15",
-    "asof": "2026-12-17",
+    "asof": "2026-12-18",
     "reg": 0,
     "current": {
       "pool": "pool5",
@@ -54,11 +54,11 @@
     },
     "note": "397999 15m 末棒 vs MA320; 前日判定, 次日生效(当日整日同池)",
     "ref": {
-      "date": "2026-12-17",
-      "close": 139615.296875,
-      "ma320": 193023.13017578126
+      "date": "2026-12-18",
+      "close": 136731.796875,
+      "ma320": 192869.69765625
     },
-    "updated": "2026-12-17 15:19:26"
+    "updated": "2026-12-18 15:17:29"
   },
   "combo": {
     "available": true,
@@ -67,10 +67,10 @@
     "hold_m9": 1,
     "hold_gate15": 0,
     "provisional": false,
-    "final": true,
-    "slot": "14:45",
-    "gate15_ts": "2026-12-18 14:45:00",
-    "m9_updated": "2026-12-18 13:46:19",
+    "final": null,
+    "slot": null,
+    "gate15_ts": null,
+    "m9_updated": null,
     "note": "组合信号：空仓 = m9 或 gate15 任一空仓；仅两者都满仓才满仓"
   }
 }
