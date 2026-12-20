@@ -1,5 +1,5 @@
 {
-  "server_time": "2026-12-18 15:17:29",
+  "server_time": "2026-12-20 17:06:55",
   "active_source": "gate15",
   "sources": {
     "gate15": "15m四因子精调闸",
@@ -11,24 +11,24 @@
   },
   "gate15": {
     "available": true,
-    "signal": 1,
+    "signal": 0,
     "fire": "STF",
     "latest_ts": "2026-12-18 15:00:00",
     "expiry": {},
     "cash_ratio": 6.24,
-    "meaning": "空仓",
-    "gate15_raw": 1,
+    "meaning": "满仓",
+    "gate15_raw": 0,
     "signal_kind": "combo"
   },
   "m9": {
     "available": true,
     "signal": 0,
     "fire": "",
-    "updated": "2026-12-18 15:17:28",
+    "updated": "2026-12-18 23:28:18",
     "last_date": "2026-12-18",
     "last_bar_ts": "2026-12-18 15:00:00",
     "latest_close": 136731.796875,
-    "cash_ratio": 11.15,
+    "cash_ratio": 11.04,
     "expiry": [],
     "note": "收盘后全量重算（bar_daily 权威收盘日线，覆盖盘中实时行；库=子库）",
     "meaning": "满仓"
@@ -56,16 +56,16 @@
     "ref": {
       "date": "2026-12-18",
       "close": 136731.796875,
-      "ma320": 192869.69765625
+      "ma320": 192867.8022949219
     },
-    "updated": "2026-12-18 15:17:29"
+    "updated": "2026-12-18 23:32:03"
   },
   "combo": {
     "available": true,
-    "signal": 1,
-    "meaning": "空仓",
+    "signal": 0,
+    "meaning": "满仓",
     "hold_m9": 1,
-    "hold_gate15": 0,
+    "hold_gate15": 1,
     "provisional": false,
     "final": null,
     "slot": null,
