@@ -1,50 +1,50 @@
 {
   "source": "sandbox_email",
-  "subject": "ETF轮动策略 | [动量排序] pool5 @ 14:00 冠军 399324.SZ",
-  "received_at": "2026-12-22 14:03:05",
+  "subject": "ETF轮动策略 | [动量排序] pool5 @ 14:15 冠军 000015.SS",
+  "received_at": "2026-12-22 14:19:04",
   "channel": "imap+send_email",
-  "ts": "2026-12-22 14:00:00",
+  "ts": "2026-12-22 14:15:00",
   "pool": "pool5",
-  "position_raw": "510880.SS (57200 股)",
+  "position_raw": "510880.SS (148700 股)",
   "position": "满仓",
   "rankings": [
     {
       "rank": 1,
-      "index": "399324.SZ",
-      "etf": "159905.SZ",
-      "r13h": 0.0055,
-      "h": 0.0042
+      "index": "000015.SS",
+      "etf": "510880.SS",
+      "r13h": 0.0054,
+      "h": 0.0064
     },
     {
       "rank": 2,
-      "index": "000015.SS",
-      "etf": "510880.SS",
-      "r13h": 0.0051,
-      "h": 0.006
+      "index": "399324.SZ",
+      "etf": "159905.SZ",
+      "r13h": 0.0044,
+      "h": 0.0031
     },
     {
       "rank": 3,
       "index": "000905.SS",
       "etf": "510500.SS",
-      "r13h": 0.0012,
-      "h": -0.0088
+      "r13h": 0.0002,
+      "h": -0.0099
     },
     {
       "rank": 4,
       "index": "399006.SZ",
       "etf": "159915.SZ",
-      "r13h": -0.0136,
-      "h": -0.0267
+      "r13h": -0.0162,
+      "h": -0.0294
     },
     {
       "rank": 5,
       "index": "000688.SS",
       "etf": "588080.SS",
-      "r13h": -0.0387,
-      "h": -0.0254
+      "r13h": -0.0406,
+      "h": -0.0273
     }
   ],
-  "champion_index": "399324.SZ",
-  "champion_etf": "159905.SZ",
-  "champion": "159905.SZ"
+  "champion_index": "000015.SS",
+  "champion_etf": "510880.SS",
+  "champion": "510880.SS"
 }
