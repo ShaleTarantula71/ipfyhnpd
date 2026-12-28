@@ -1,7 +1,7 @@
 {
   "source": "sandbox_email",
   "subject": "ETF轮动策略 | [动量排序] pool5 @ 09:30 冠军 000015.SS",
-  "received_at": "2026-12-28 09:35:05",
+  "received_at": "2026-12-28 09:35:10",
   "channel": "imap+send_email",
   "ts": "2026-12-28 09:30:00",
   "pool": "pool5",
