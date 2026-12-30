@@ -1,19 +1,19 @@
 {
-  "server_time": "2026-12-30 15:03:58",
-  "source": "station_db_eod",
+  "server_time": "2026-12-30 15:13:00",
+  "source": "intraday_state_selfproduce",
   "method": "signal_trajectory_projection",
   "signal_kind": "combo(m9|gate15)",
   "horizon_days": 10,
   "generated_for": "2026-12-30",
   "latest_gate15": {
     "signal": 0,
-    "ts": "2026-12-30 14:45:00",
+    "ts": "2026-12-30 15:00:00",
     "fire_func": "",
     "signal_kind": "combo"
   },
   "latest_gate15_raw": {
     "signal": 0,
-    "ts": "2026-12-30 14:45:00",
+    "ts": "2026-12-30 15:00:00",
     "fire_func": ""
   },
   "latest_m9": {
@@ -795,25 +795,25 @@
   ],
   "swap": {
     "available": true,
-    "tag": "sw14",
+    "tag": "sw15",
     "asof": "2026-12-29",
     "reg": 0,
     "current": {
-      "pool": "pool4",
-      "label": "熊池 pool4"
+      "pool": "pool5",
+      "label": "熊池 pool5"
     },
     "next": {
-      "pool": "pool4",
-      "label": "熊池 pool4",
+      "pool": "pool5",
+      "label": "熊池 pool5",
       "flip": false
     },
     "last_flip": {
-      "date": "2026-08-20",
+      "date": "2026-09-03",
       "from": "pool1",
-      "to": "pool4"
+      "to": "pool5"
     },
-    "note": "397999 15m 末棒 vs MA240; 前日判定, 次日生效(当日整日同池)",
-    "updated": "2026-12-29 15:14:56"
+    "note": "397999 15m 末棒 vs MA320; 前日判定, 次日生效(当日整日同池)",
+    "updated": "2026-12-29 15:13:50"
   },
   "note": "未来交易日仅跳过周末, 未排除法定节假日; gate15 即时版无未来棒可算, 按最新值平推; m9 按锁定剩余 remain 外推。语义 raw: 1=空仓 0=满仓。"
 }
