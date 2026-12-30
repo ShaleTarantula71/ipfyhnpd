@@ -1,5 +1,5 @@
 {
-  "server_time": "2026-12-29 15:14:57",
+  "server_time": "2026-12-30 09:30:03",
   "active_source": "gate15",
   "sources": {
     "gate15": "15m四因子精调闸",
@@ -24,11 +24,11 @@
     "available": true,
     "signal": 0,
     "fire": "",
-    "updated": "2026-12-29 15:14:57",
+    "updated": "2026-12-30 08:50:55",
     "last_date": "2026-12-29",
     "last_bar_ts": "2026-12-29 15:00:00",
     "latest_close": 121644.5,
-    "cash_ratio": 10.41,
+    "cash_ratio": 10.51,
     "expiry": [],
     "note": "收盘后全量重算（bar_daily 权威收盘日线，覆盖盘中实时行；库=子库）",
     "meaning": "满仓"
@@ -58,7 +58,7 @@
       "close": 121644.5,
       "ma320": 191215.544140625
     },
-    "updated": "2026-12-29 15:14:57"
+    "updated": "2026-12-29 15:13:50"
   },
   "combo": {
     "available": true,
