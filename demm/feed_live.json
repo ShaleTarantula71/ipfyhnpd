@@ -1,5 +1,5 @@
 {
-  "server_time": "2026-12-30 17:22:48",
+  "server_time": "2026-12-31 09:30:01",
   "active_source": "gate15",
   "sources": {
     "gate15": "15m四因子精调闸",
@@ -24,7 +24,7 @@
     "available": true,
     "signal": 0,
     "fire": "",
-    "updated": "2026-12-30 17:22:48",
+    "updated": "2026-12-31 08:50:46",
     "last_date": "2026-12-30",
     "last_bar_ts": "2026-12-30 15:00:00",
     "latest_close": 120043.3984375,
